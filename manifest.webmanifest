@@ -1,0 +1,1 @@
+{"name": "EX5 Viagens", "short_name": "EX5 Viagens", "lang": "pt-BR", "start_url": ".", "display": "standalone", "background_color": "#eeeef0", "theme_color": "#eeeef0", "icons": [{"src": "icon-180.png", "sizes": "180x180", "type": "image/png"}, {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
